@@ -79,6 +79,6 @@ There are three configurable values in the Support-page config:
 | user_model         | model  | App\Models\User::class               | Set the User Model to use                                              |
 | layout.name        | string | null                                 | Blade view to extend when rendering the support page                   |
 | layout.section     | string | null                                 | Layout section to render content into                                  |
-| template           | string | govuk                                | Set the layout to use (govuk, bulma or bootstrap)                      |
+| template           | string | govuk                                | Set the layout to use (govuk, bulma, or bootstrap)                     |
 
 The optional `layout` configuration options only apply to the Bulma templates.
