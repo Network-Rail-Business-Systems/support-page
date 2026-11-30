@@ -24,6 +24,6 @@ return [
         'section' => null,
     ],
 
-    /** Which blade template set to use: govuk, bulma */
+    /** Which blade template set to use: govuk, bulma, bootstrap */
     'template' => 'govuk',
 ];
